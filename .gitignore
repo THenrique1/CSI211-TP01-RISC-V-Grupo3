@@ -1,0 +1,7 @@
+# Executáveis gerados pelo Icarus Verilog (na raiz)
+/cpu
+/tb_*
+*.vvp
+
+# Formas de onda
+*.vcd
